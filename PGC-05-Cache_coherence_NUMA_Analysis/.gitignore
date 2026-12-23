@@ -1,0 +1,39 @@
+# Compiled binaries
+*.o
+*.out
+*.exe
+a.out
+
+# Build directories
+build/
+bin/
+obj/
+
+# Debug files
+*.log
+*.core
+core
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Python cache (if Python scripts are used)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated result files
+results/
+output/
